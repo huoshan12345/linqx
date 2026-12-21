@@ -1,4 +1,4 @@
-# linqx [![NPM Version](https://img.shields.io/npm/v/linqx)](https://www.npmjs.com/package/linqx) [![LICENSE](https://img.shields.io/github/license/mashape/apistatus.svg)](LICENSE.TXT) [![Build](https://github.com/huoshan12345/linqx/actions/workflows/build.yml/badge.svg)](https://github.com/huoshan12345/linqx/actions/workflows/build.yml)
+# linqx [![NPM Version](https://img.shields.io/npm/v/linqx)](https://www.npmjs.com/package/linqx) [![License: MITNC-1.0 / MIT](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![Build](https://github.com/huoshan12345/linqx/actions/workflows/build.yml/badge.svg)](https://github.com/huoshan12345/linqx/actions/workflows/build.yml)
 
 Modern fork of the original [linq](https://github.com/mihaifm/linq) for JavaScript.
 
@@ -306,4 +306,4 @@ Independent community fork.
 
 # License
 
-MIT
+Modifications and new contributions by `huoshan12345` are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Original upstream code from [linq](https://github.com/mihaifm/linq) remains under the MIT License (see [LICENSE](LICENSE)).
